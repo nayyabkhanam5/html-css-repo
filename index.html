@@ -1,0 +1,976 @@
+<!--<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clothing Store | Premium Fashion & Apparel</title>
+    <meta name="description"
+        content="Discover premium fashion trends and exclusive collections for women, men, kids, and home. Shop now for the finest garments.">
+    <!-- Google Fonts: Outfit and Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- STICKY HEADER -->
+    <header class="main-header" id="main-header">
+        <div class="header-container">
+            <a href="#" class="logo-brand" id="logo-brand">
+                Clothing <span>Store</span>
+            </a>
+            <nav class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="#" class="active">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions" id="header-actions">
+                <div class="search-wrapper" id="search-wrapper">
+                    <button class="icon-btn" aria-label="Search" id="btn-search">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                        </svg>
+                    </button>
+                    <div class="search-dropdown" id="search-dropdown">
+                        <input type="text" class="search-input" placeholder="Enter your email..." id="search-input" />
+                        <span class="search-subscribe-btn" id="search-subscribe-btn">SUBSCRIBE</span>
+                    </div>
+                </div>
+                <button class="icon-btn cart-btn" aria-label="Shopping Cart" id="btn-cart">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z" />
+                    </svg>
+                    <span class="cart-badge">2</span>
+                </button>
+                <a href="#login" class="login-btn" id="btn-login">Log in</a>
+                <!-- Mobile Navigation Toggle -->
+                <button class="menu-toggle" aria-label="Toggle Menu" id="menu-toggle-btn">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero-section" id="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title animate-fade-in">Clothing Store</h1>
+            <p class="hero-subtitle animate-fade-in-delayed">Welcome to our store</p>
+            <a href="#products" class="hero-cta animate-fade-in-delayed-more">Explore Now</a>
+        </div>
+    </section>
+
+    <!-- ABOUT US SECTION -->
+    <section class="about-section" id="about">
+        <div class="section-container">
+            <h2 class="section-title">About Us</h2>
+            <div class="about-grid">
+                <!-- Card 1: For Women -->
+                <div class="about-card" id="about-card-women">
+                    <div class="about-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=80"
+                            alt="Women fashion clothing racks" class="about-image">
+                    </div>
+                    <div class="about-card-content">
+                        <h3>For women</h3>
+                        <p>Curated premium collections featuring elegant dresses, tailored blazers, luxury knitwear, and
+                            modern accessories for the contemporary woman.</p>
+                        <a href="#products" class="read-more-link">Read more <span>&rarr;</span></a>
+                    </div>
+                </div>
+                <!-- Card 2: For Men -->
+                <div class="about-card" id="about-card-men">
+                    <div class="about-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1540221652346-e5dd6b50f3e7?auto=format&fit=crop&w=800&q=80"
+                            alt="Men fashion dapper folded clothes" class="about-image">
+                    </div>
+                    <div class="about-card-content">
+                        <h3>For men</h3>
+                        <p>Impeccably cut suits, versatile casual wear, organic cotton shirts, and timeless outerwear
+                            crafted from premium wool, cashmere, and denim.</p>
+                        <a href="#products" class="read-more-link">Read more <span>&rarr;</span></a>
+                    </div>
+                </div>
+                <!-- Card 3: For Kids & Home -->
+                <div class="about-card" id="about-card-kids">
+                    <div class="about-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=800&q=80"
+                            alt="Kids wardrobe and premium home fabrics" class="about-image">
+                    </div>
+                    <div class="about-card-content">
+                        <h3>For kids & home</h3>
+                        <p>Ultra-soft organic fabrics for children's comfort and curated lifestyle textiles, linens, and
+                            accessories to elevate your home sanctuary.</p>
+                        <a href="#products" class="read-more-link">Read more <span>&rarr;</span></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROMO SECTION -->
+    <section class="promo-section" id="promo">
+        <div class="promo-bg-image"
+            style="background-image: url('https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1600&q=80');">
+        </div>
+        <div class="promo-overlay"></div>
+        <div class="promo-content">
+            <div class="promo-text-wrapper">
+                <span class="promo-tagline">Autumn / Winter Clearance</span>
+                <h2>SALE TO -70% LAST 2 DAYS</h2>
+                <a href="#products" class="promo-btn">SHOP NOW</a>
+            </div>
+            <div class="huge-accent-text">70</div>
+        </div>
+    </section>
+
+    <!-- FEATURES SECTION -->
+    <section class="features-section" id="features">
+        <div class="section-container grid-2-col">
+            <div class="features-header">
+                <span class="section-tag">Benefits</span>
+                <h2 class="features-title">Features Our Store</h2>
+            </div>
+            <div class="features-grid">
+                <!-- Feature 1: Best Prices -->
+                <div class="feature-item" id="feature-best-prices">
+                    <div class="feature-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M7 7h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2zM9 16h6m-3-7v4M9 11h6" />
+                        </svg>
+                    </div>
+                    <div class="feature-info">
+                        <h3>Best Prices</h3>
+                        <p>Unmatched value with our direct-to-consumer model, passing savings directly to you without
+                            luxury markup.</p>
+                    </div>
+                </div>
+                <!-- Feature 2: Global Shipping -->
+                <div class="feature-item" id="feature-shipping">
+                    <div class="feature-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 002 2h2a2.5 2.5 0 002.5-2.5V14a2 2 0 00-2-2h-.5A2 2 0 0116 8V5a2 2 0 00-2-2h-3.5a2 2 0 00-2 2v.5" />
+                        </svg>
+                    </div>
+                    <div class="feature-info">
+                        <h3>Global Shipping</h3>
+                        <p>Enjoy fast, tracked, and carbon-neutral shipping straight to your doorstep in over 150
+                            countries worldwide.</p>
+                    </div>
+                </div>
+                <!-- Feature 3: Easy Returns -->
+                <div class="feature-item" id="feature-returns">
+                    <div class="feature-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 4v5h.582m15.356 2A8.001 8.001 0 1121.21 8H18.5" />
+                        </svg>
+                    </div>
+                    <div class="feature-info">
+                        <h3>Easy Returns</h3>
+                        <p>Not fully satisfied? Return your purchase easily within 30 days for a full refund or direct
+                            size exchange.</p>
+                    </div>
+                </div>
+                <!-- Feature 4: 24/7 Support -->
+                <div class="feature-item" id="feature-support">
+                    <div class="feature-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z" />
+                        </svg>
+                    </div>
+                    <div class="feature-info">
+                        <h3>24/7 Support</h3>
+                        <p>Our dedicated boutique customer experience team is online around the clock to assist you with
+                            order sizes.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- OUR PRODUCTS SECTION -->
+    <section class="products-section" id="products">
+        <div class="section-container">
+            <h2 class="section-title">Our products</h2>
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card" id="product-1">
+                    <div class="product-image-container">
+                        <img src="https://images.unsplash.com/photo-1501196354995-cbb51c65aaea?auto=format&fit=crop&w=800&q=80"
+                            alt="Shirt" class="product-image">
+                        <div class="product-name-badge">SHIRT</div>
+                        <div class="product-hover-overlay">
+                            <span class="product-hover-name">SHIRT</span>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <a href="#" class="product-name">SHIRT</a>
+                        <span class="product-price">$ 69.99</span>
+                    </div>
+                </div>
+                <!-- Product 2 -->
+                <div class="product-card" id="product-2">
+                    <div class="product-image-container">
+                        <img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=800&q=80"
+                            alt="Light Shirt" class="product-image">
+                        <div class="product-name-badge">LIGHT SHIRT</div>
+                        <div class="product-hover-overlay">
+                            <span class="product-hover-name">LIGHT SHIRT</span>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <a href="#" class="product-name">LIGHT SHIRT</a>
+                        <span class="product-price">$ 89.99</span>
+                    </div>
+                </div>
+                <!-- Product 3 -->
+                <div class="product-card" id="product-3">
+                    <div class="product-image-container">
+                        <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=800&q=80"
+                            alt="Jacket" class="product-image">
+                        <div class="product-name-badge">JACKET</div>
+                        <div class="product-hover-overlay">
+                            <span class="product-hover-name">JACKET</span>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <a href="#" class="product-name">JACKET</a>
+                        <span class="product-price">$ 129.99</span>
+                    </div>
+                </div>
+                <!-- Product 4 -->
+                <div class="product-card" id="product-4">
+                    <div class="product-image-container">
+                        <img src="https://images.unsplash.com/photo-1618886614638-80e3c103d31a?auto=format&fit=crop&w=800&q=80"
+                            alt="Denim Shirt" class="product-image">
+                        <div class="product-name-badge">DENIM SHIRT</div>
+                        <div class="product-hover-overlay">
+                            <span class="product-hover-name">DENIM SHIRT</span>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <a href="#" class="product-name">DENIM SHIRT</a>
+                        <span class="product-price">$ 179.99</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="newsletter-section" id="newsletter">
+        <div class="newsletter-container">
+            <h2 class="newsletter-title">Be the first to know!</h2>
+            <p class="newsletter-subtitle">Subscribe to our newsletter</p>
+            <!-- Search Row: icon → animated input → subscribe button -->
+            <div class="newsletter-search-row" id="newsletter-search-row">
+                <button type="button" class="newsletter-search-btn" id="newsletter-search-btn"
+                    aria-label="Open email subscription input">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                    </svg>
+                </button>
+                <div class="newsletter-input-wrap" id="newsletter-input-wrap">
+                    <input type="email" class="newsletter-email-input" id="newsletter-email-input"
+                        placeholder="Enter your email..." autocomplete="email" />
+                </div>
+                <button type="button" class="newsletter-subscribe-btn" id="newsletter-subscribe-btn">SUBSCRIBE</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ASYMMETRIC GALLERY SECTION -->
+    <section class="gallery-section">
+        <div class="gallery-container">
+            <div class="gallery-layout">
+                <!-- Left: Tall Card -->
+                <div class="gallery-item gallery-tall" id="gallery-1">
+                    <img src="https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?auto=format&fit=crop&w=800&q=80"
+                        alt="Beautiful pastel summer clothes hanging" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <span>Season 2026</span>
+                            <h3>Summer Vibes</h3>
+                            <a href="#products" class="gallery-link">Explore Collection &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Right Stack: Top Card -->
+                <div class="gallery-item gallery-wide" id="gallery-2">
+                    <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&w=800&q=80"
+                        alt="Tailored premium suits" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <span>Tailored Suits</span>
+                            <h3>Formal wear</h3>
+                            <a href="#products" class="gallery-link">Shop Collection &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Right Stack: Bottom Card -->
+                <div class="gallery-item gallery-wide" id="gallery-3">
+                    <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=800&q=80"
+                        alt="Premium leather footwear craft" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <span>Leather Craft</span>
+                            <h3>Foot wear</h3>
+                            <a href="#products" class="gallery-link">View Collection &rarr;</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LATEST NEWS SECTION -->
+    <section class="news-section" id="news">
+        <div class="section-container">
+            <h2 class="section-title">Latest News</h2>
+            <div class="news-grid">
+                <!-- Blog Card 1 -->
+                <div class="news-card" id="news-card-1">
+                    <div class="news-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?auto=format&fit=crop&w=800&q=80"
+                            alt="Boutique open sign board" class="news-image">
+                    </div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span class="news-date">June 1, 2026</span>
+                            <span class="news-dot"></span>
+                            <span class="news-author">Editorial</span>
+                        </div>
+                        <h3>We are open!</h3>
+                        <p>We are absolutely thrilled to welcome you back to our brick-and-mortar boutique spaces with
+                            curated luxury services, direct styling guidance, and hot espresso bars.</p>
+                        <a href="#news" class="read-more-link">Read more <span>&rarr;</span></a>
+                    </div>
+                </div>
+                <!-- Blog Card 2 -->
+                <div class="news-card" id="news-card-2">
+                    <div class="news-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=800&q=80"
+                            alt="Warm winter sweater fabrics on racks" class="news-image">
+                    </div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span class="news-date">May 28, 2026</span>
+                            <span class="news-dot"></span>
+                            <span class="news-author">Trends</span>
+                        </div>
+                        <h3>New arrivals!</h3>
+                        <p>Our Autumn/Winter collection is finally here. Discover soft Italian cashmere, structural
+                            organic cotton knitwear, and modular outerwear tailored for transitional temperatures.</p>
+                        <a href="#news" class="read-more-link">Read more <span>&rarr;</span></a>
+                    </div>
+                </div>
+                <!-- Blog Card 3 -->
+                <div class="news-card" id="news-card-3">
+                    <div class="news-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=800&q=80"
+                            alt="Street boutique display display window" class="news-image">
+                    </div>
+                    <div class="news-content">
+                        <div class="news-meta">
+                            <span class="news-date">May 24, 2026</span>
+                            <span class="news-dot"></span>
+                            <span class="news-author">Events</span>
+                        </div>
+                        <h3>Sale event!</h3>
+                        <p>Join us this upcoming weekend for our exclusive designer samples sales with discounts
+                            reaching up to 70% off. Early access for premium loyalty program members.</p>
+                        <a href="#news" class="read-more-link">Read more <span>&rarr;</span></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LAST COLLECTION SECTION -->
+    <section class="collection-section">
+        <div class="section-container">
+            <h2 class="section-title tracking-wide">LAST COLLECTION</h2>
+            <div class="collection-grid">
+
+                <!-- Row 1, Item 1 – social icons slide in from LEFT -->
+                <div class="collection-item col-from-left" id="col-img-1">
+                    <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=600&h=600&q=80"
+                        alt="Dapper model shoot" class="collection-img">
+                    <div class="col-social-overlay">
+                        <div class="col-social-icons">
+                            <a href="#" class="col-social-link" aria-label="Instagram">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                                </svg>
+                            </a>
+                            <a href="#" class="col-social-link" aria-label="Twitter">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.736-8.859L1.254 2.25H8.08l4.259 5.632L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77z" />
+                                </svg>
+                            </a>
+                            <a href="#" class="col-social-link" aria-label="Facebook">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Row 1, Item 2 – social icons slide in from RIGHT -->
+                <div class="collection-item col-from-right" id="col-img-2">
+                    <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=600&h=600&q=80"
+                        alt="Fashion catalog model pose" class="collection-img">
+                    <div class="col-social-overlay">
+                        <div class="col-social-icons">
+                            <a href="#" class="col-social-link" aria-label="Instagram">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                                </svg>
+                            </a>
+                            <a href="#" class="col-social-link" aria-label="Twitter">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.736-8.859L1.254 2.25H8.08l4.259 5.632L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77z" />
+                                </svg>
+                            </a>
+                            <a href="#" class="col-social-link" aria-label="Facebook">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Row 1, Item 3 – social icons slide in from TOP -->
+                <div class="collection-item col-from-top" id="col-img-3">
+                    <img src="https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?auto=format&fit=crop&w=600&h=600&q=80"
+                        alt="Urban style models shoot" class="collection-img">
+                    <div class="col-social-overlay">
+                        <div class="col-social-icons">
+                            <a href="#" class="col-social-link" aria-label="Instagram">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                                </svg>
+                            </a>
+                            <a href="#" class="col-social-link" aria-label="Twitter">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.736-8.859L1.254 2.25H8.08l4.259 5.632L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77z" />
+                                </svg>
+                            </a>
+                            <a href="#" class="col-social-link" aria-label="Facebook">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Row 2, Item 4 – social icons slide in from BOTTOM -->
+                <div class="collection-item col-from-bottom" id="col-img-4">
+                    <img src="https://images.unsplash.com/photo-1485230895905-ec40ba36b9bc?auto=format&fit=crop&w=600&h=600&q=80"
+                        alt="Denim fashion jacket collection" class="collection-img">
+                    <div class="col-social-overlay">
+                        <div class="col-social-icons">
+                            <a href="#" class="col-social-link" aria-label="Instagram">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                                </svg>
+                            </a>
+                            <a href="#" class="col-social-link" aria-label="Twitter">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.736-8.859L1.254 2.25H8.08l4.259 5.632L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77z" />
+                                </svg>
+                            </a>
+                            <a href="#" class="col-social-link" aria-label="Facebook">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Row 2, Item 5 – social icons appear from UPPER-LEFT -->
+                <div class="collection-item col-from-topleft" id="col-img-5">
+                    <img src="https://images.unsplash.com/photo-1501196354995-cbb51c65aaea?auto=format&fit=crop&w=600&h=600&q=80"
+                        alt="Model wearing stylish glasses catalog look" class="collection-img">
+                    <div class="col-social-overlay">
+                        <div class="col-social-icons">
+                            <a href="#" class="col-social-link" aria-label="Instagram">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                                </svg>
+                            </a>
+                            <a href="#" class="col-social-link" aria-label="Twitter">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.736-8.859L1.254 2.25H8.08l4.259 5.632L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77z" />
+                                </svg>
+                            </a>
+                            <a href="#" class="col-social-link" aria-label="Facebook">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Row 2, Item 6 – social icons appear from BOTTOM-RIGHT -->
+                <div class="collection-item col-from-bottomright" id="col-img-6">
+                    <img src="https://images.unsplash.com/photo-1475189778702-5ec9941484ae?auto=format&fit=crop&w=600&h=600&q=80"
+                        alt="Casual sunset outerwear styling portrait" class="collection-img">
+                    <div class="col-social-overlay">
+                        <div class="col-social-icons">
+                            <a href="#" class="col-social-link" aria-label="Instagram">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                                </svg>
+                            </a>
+                            <a href="#" class="col-social-link" aria-label="Twitter">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.736-8.859L1.254 2.25H8.08l4.259 5.632L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117L17.083 19.77z" />
+                                </svg>
+                            </a>
+                            <a href="#" class="col-social-link" aria-label="Facebook">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS SECTION -->
+    <section class="testimonials-section" id="testimonials">
+        <div class="testimonials-container">
+            <h2 class="testimonials-title">Testimonials</h2>
+
+            <div class="testimonial-slider-container">
+                <!-- Navigation Left -->
+                <button class="slider-arrow arrow-left" aria-label="Previous testimonial" id="btn-testimonial-prev">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
+                    </svg>
+                </button>
+
+                <!-- Testimonial Viewport -->
+                <div class="testimonial-carousel-viewport">
+                    <div class="testimonial-carousel-track" id="testimonial-track">
+                        <!-- Card 1 -->
+                        <div class="testimonial-card active">
+                            <div class="testimonial-avatar-wrapper">
+                                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&h=150&q=80"
+                                    alt="Customer Victoria Davis headshot" class="testimonial-avatar">
+                            </div>
+                            <div class="testimonial-text">
+                                <blockquote>
+                                    "Clothing Store has the best collection and quality! Delivery was extremely fast, and
+                                    customer support was very helpful in selecting the perfect trench coat size."
+                                </blockquote>
+                            </div>
+                            <div class="testimonial-author">
+                                <span class="author-name">Victoria Davis</span>
+                                <span class="author-title">Premium Member</span>
+                            </div>
+                        </div>
+
+                        <!-- Card 2 -->
+                        <div class="testimonial-card">
+                            <div class="testimonial-avatar-wrapper">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&h=150&q=80"
+                                    alt="Customer Daniel Carter headshot" class="testimonial-avatar">
+                            </div>
+                            <div class="testimonial-text">
+                                <blockquote>
+                                    "Clothing Store has exceptional tailoring and premium fabrics! My new custom-fit formal suit fits perfectly, and their team went above and beyond to ensure delivery arrived on time."
+                                </blockquote>
+                            </div>
+                            <div class="testimonial-author">
+                                <span class="author-name">Daniel Carter</span>
+                                <span class="author-title">Verified Buyer</span>
+                            </div>
+                        </div>
+
+                        <!-- Card 3 -->
+                        <div class="testimonial-card">
+                            <div class="testimonial-avatar-wrapper">
+                                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=150&h=150&q=80"
+                                    alt="Customer Sophia Martinez headshot" class="testimonial-avatar">
+                            </div>
+                            <div class="testimonial-text">
+                                <blockquote>
+                                    "Clothing Store has the most stunning seasonal styles! The Summer Vibes linen collection is extremely breathable and chic, making it my favorite hot-weather outfit."
+                                </blockquote>
+                            </div>
+                            <div class="testimonial-author">
+                                <span class="author-name">Sophia Martinez</span>
+                                <span class="author-title">Fashion Blogger</span>
+                            </div>
+                        </div>
+
+                        <!-- Card 4 -->
+                        <div class="testimonial-card">
+                            <div class="testimonial-avatar-wrapper">
+                                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=150&h=150&q=80"
+                                    alt="Customer Marcus Sterling headshot" class="testimonial-avatar">
+                            </div>
+                            <div class="testimonial-text">
+                                <blockquote>
+                                    "Clothing Store has defined a new benchmark for online fashion! Direct pricing, carbon-neutral shipping, and outstanding boutique service make it my absolute go-to store."
+                                </blockquote>
+                            </div>
+                            <div class="testimonial-author">
+                                <span class="author-name">Marcus Sterling</span>
+                                <span class="author-title">Loyalty Member</span>
+                            </div>
+                        </div>
+
+                        <!-- Card 5 -->
+                        <div class="testimonial-card">
+                            <div class="testimonial-avatar-wrapper">
+                                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=150&h=150&q=80"
+                                    alt="Customer Emily Watson headshot" class="testimonial-avatar">
+                            </div>
+                            <div class="testimonial-text">
+                                <blockquote>
+                                    "Clothing Store has incredible handmade footwear craftsmanship! The new leather shoes are very comfortable, look timeless, and the packaging details were beautiful."
+                                </blockquote>
+                            </div>
+                            <div class="testimonial-author">
+                                <span class="author-name">Emily Watson</span>
+                                <span class="author-title">Style Enthusiast</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Navigation Right -->
+                <button class="slider-arrow arrow-right" aria-label="Next testimonial" id="btn-testimonial-next">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Dots Indicator -->
+            <div class="testimonial-dots" id="testimonial-dots">
+                <span class="testimonial-dot active" data-index="0"></span>
+                <span class="testimonial-dot" data-index="1"></span>
+                <span class="testimonial-dot" data-index="2"></span>
+                <span class="testimonial-dot" data-index="3"></span>
+                <span class="testimonial-dot" data-index="4"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- OUR OFFICE SECTION -->
+    <section class="office-section" id="contact">
+        <div class="section-container">
+            <h2 class="section-title">Our office</h2>
+            <div class="office-grid">
+                <!-- Column 1: Main Store Info -->
+                <div class="office-info-card" id="office-info">
+                    <div class="office-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?auto=format&fit=crop&w=800&q=80"
+                            alt="Main Flagship Clothing Store Interior" class="office-image">
+                    </div>
+                    <div class="office-details-content">
+                        <h3>Main Store</h3>
+                        <ul class="office-details-list">
+                            <li>
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                                    stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                                </svg>
+                                <span>742 fashion avenue, suite 100, New York, NY 10018</span>
+                            </li>
+                            <li>
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                                    stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                                </svg>
+                                <span>+1 (212) 555-0199</span>
+                            </li>
+                            <li>
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                                    stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                                </svg>
+                                <span>support@clothingstore.com</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Column 2: Map Image -->
+                <div class="office-map-card" id="office-map">
+                    <div class="map-mockup-wrapper">
+                        <img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?auto=format&fit=crop&w=1200&q=80"
+                            alt="Office location map" class="office-map-image">
+                        <div class="map-label-tooltip">
+                            <h4>Clothing Store HQ</h4>
+                            <p>Fashion Avenue, New York</p>
+                        </div>
+                    </div>
+                    <div class="office-details-content">
+                        <h3>New York Office</h3>
+                        <p class="office-subtext">Our headquarters, creative studios, and distribution centers are based
+                            in the heart of New York's iconic Fashion District.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER SECTION -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <!-- Col 1: Brand Info -->
+            <div class="footer-col brand-col">
+                <a href="#" class="logo-brand text-white">
+                    Clothing <span>Store</span>
+                </a>
+                <p class="brand-desc">Your ultimate style destination for sustainable, hand-crafted, premium fashion
+                    apparel, tailoring, and footwear.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Instagram">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Pinterest">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12.017 0C5.396 0 0 5.397 0 12.017c0 5.078 3.158 9.41 7.61 11.17-.105-.949-.199-2.403.041-3.437.218-.93 1.407-5.968 1.407-5.968s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.023 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738.098.119.112.224.083.345l-.333 1.36c-.053.22-.174.267-.402.161-1.499-.698-2.436-2.889-2.436-4.649 0-3.785 2.75-7.262 7.929-7.262 4.163 0 7.398 2.967 7.398 6.931 0 4.136-2.607 7.464-6.227 7.464-1.216 0-2.359-.631-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24 12.017 24c6.62 0 12-5.38 12-12.017C24 5.397 18.637 0 12.017 0z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Col 2: Navigation Links -->
+            <div class="footer-col links-col">
+                <h3>Navigation</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Col 3: Support Info -->
+            <div class="footer-col support-col">
+                <h3>Support</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Size Guide</a></li>
+                    <li><a href="#">Shipping & Returns</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="footer-bottom-container">
+                <p>&copy; 2026 Clothing Store. All rights reserved. Designed with precision and style.</p>
+                <a href="#hero" class="back-to-top" aria-label="Back to top">
+                    <span>Back to top</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M5 10l7-7m0 0l7 7m-7-7v18" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Simple Scroll and Sticky Header Interactions -->
+    <script>
+        // Sticky Header on Scroll
+        window.addEventListener('scroll', function () {
+            const header = document.getElementById('main-header');
+            if (window.scrollY > 50) {
+                header.classList.add('sticky');
+            } else {
+                header.classList.remove('sticky');
+            }
+        });
+
+        // Mobile Menu Toggle
+        const menuToggleBtn = document.getElementById('menu-toggle-btn');
+        const navMenu = document.getElementById('nav-menu');
+        menuToggleBtn.addEventListener('click', function () {
+            navMenu.classList.toggle('active');
+        });
+
+        // Search Toggle
+        const btnSearch = document.getElementById('btn-search');
+        const searchDropdown = document.getElementById('search-dropdown');
+        const searchInput = document.getElementById('search-input');
+        btnSearch.addEventListener('click', function (e) {
+            e.stopPropagation();
+            searchDropdown.classList.toggle('open');
+            if (searchDropdown.classList.contains('open')) {
+                searchInput.focus();
+            }
+        });
+        document.addEventListener('click', function (e) {
+            if (!document.getElementById('search-wrapper').contains(e.target)) {
+                searchDropdown.classList.remove('open');
+            }
+        });
+
+        // Newsletter Search Row – click icon → animated input reveals, Subscribe stays visible
+        const newsletterSearchBtn = document.getElementById('newsletter-search-btn');
+        const newsletterSearchRow = document.getElementById('newsletter-search-row');
+        const newsletterEmailInput = document.getElementById('newsletter-email-input');
+        const newsletterSubscribeBtn = document.getElementById('newsletter-subscribe-btn');
+
+        if (newsletterSearchBtn && newsletterSearchRow) {
+            newsletterSearchBtn.addEventListener('click', function (e) {
+                e.stopPropagation();
+                newsletterSearchRow.classList.toggle('active');
+                if (newsletterSearchRow.classList.contains('active') && newsletterEmailInput) {
+                    setTimeout(function () { newsletterEmailInput.focus(); }, 60);
+                }
+            });
+
+            if (newsletterSubscribeBtn) {
+                newsletterSubscribeBtn.addEventListener('click', function (e) {
+                    e.stopPropagation();
+                    if (newsletterEmailInput && newsletterEmailInput.value.trim()) {
+                        alert('Thank you for subscribing!');
+                        newsletterEmailInput.value = '';
+                        newsletterSearchRow.classList.remove('active');
+                    } else {
+                        newsletterSearchRow.classList.add('active');
+                        setTimeout(function () { newsletterEmailInput.focus(); }, 60);
+                    }
+                });
+            }
+
+            document.addEventListener('click', function (e) {
+                if (!newsletterSearchRow.contains(e.target)) {
+                    newsletterSearchRow.classList.remove('active');
+                }
+            });
+        }
+
+        // Testimonials Carousel Logic
+        const track = document.getElementById('testimonial-track');
+        const cards = document.querySelectorAll('.testimonial-card');
+        const dots = document.querySelectorAll('.testimonial-dot');
+        const btnPrev = document.getElementById('btn-testimonial-prev');
+        const btnNext = document.getElementById('btn-testimonial-next');
+        let testimonialIndex = 0;
+
+        function updateTestimonialCarousel() {
+            if (!track || cards.length === 0) return;
+            
+            // Slide track
+            const step = 100 / cards.length;
+            track.style.transform = `translateX(-${testimonialIndex * step}%)`;
+            
+            // Update active states
+            cards.forEach((card, idx) => {
+                if (idx === testimonialIndex) {
+                    card.classList.add('active');
+                } else {
+                    card.classList.remove('active');
+                }
+            });
+            
+            dots.forEach((dot, idx) => {
+                if (idx === testimonialIndex) {
+                    dot.classList.add('active');
+                } else {
+                    dot.classList.remove('active');
+                }
+            });
+        }
+
+        if (btnNext) {
+            btnNext.addEventListener('click', () => {
+                testimonialIndex = (testimonialIndex + 1) % cards.length;
+                updateTestimonialCarousel();
+            });
+        }
+
+        if (btnPrev) {
+            btnPrev.addEventListener('click', () => {
+                testimonialIndex = (testimonialIndex - 1 + cards.length) % cards.length;
+                updateTestimonialCarousel();
+            });
+        }
+
+        dots.forEach((dot, idx) => {
+            dot.addEventListener('click', () => {
+                testimonialIndex = idx;
+                updateTestimonialCarousel();
+            });
+        });
+    </script>
+</body>
+
+</html>
